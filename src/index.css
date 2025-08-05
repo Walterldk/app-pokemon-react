@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+  margin: 0;
+  font-family: 'Press Start 2P', cursive;
+}
+
+h1, .pixel-font {
+  font-family: 'Press Start 2P', cursive, sans-serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  color: #2d2d72;
+}
+
+.card {
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0 8px 32px 0 #4b006e33, 0 0 0 4px #a78bfa22;
+  margin: 40px auto;
+  max-width: 500px;
+  padding: 32px 24px;
+  border-radius: 24px;
+  border: 2px solid #7c3aed;
+  transition: box-shadow 0.3s, transform 0.3s;
+  backdrop-filter: blur(2px);
+  animation: fadeInUp 1s;
+}
+
+.card:hover {
+  box-shadow: 0 16px 40px 0 #4b006e55, 0 0 0 6px #a78bfa44;
+  transform: translateY(-8px) scale(1.02);
+}
+
+.card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #7c3aed;
+  text-shadow: 0 0 8px #a78bfa, 0 0 2px #fff;
+  animation: shine 2s infinite alternate;
+}
+
+@keyframes shine {
+  0% { text-shadow: 0 0 8px #a78bfa, 0 0 2px #fff; }
+  100% { text-shadow: 0 0 24px #a78bfa, 0 0 8px #fff; }
+}
+
+.card img {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 16px #a78bfa);
+}
+
+.card h3 {
+  color: #2d2d72;
+}
+
+.card ul {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.card p, .card li {
+  color: #333;
+}
+
+/* FONDO DE PANTALLA*/
+body {
+    background: url("/pokemon-fondo.png") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.pokemon-image-box {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 24px auto;
+  background: #f3e8ff;
+  border: 3px solid #7c3aed;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 24px #4b006e33;
+}
+
+.pokemon-image {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.pokemon-image-box:hover {
+  box-shadow: 0 0 32px 8px #a78bfa, 0 4px 24px #4b006e33;
+  transform: scale(1.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pokemon-image {
+  transition: transform 0.2s;
+}
+
+.pokemon-image-box:hover .pokemon-image {
+  transform: scale(1.08) rotate(-5deg);
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #7c3aed;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .card {
+    max-width: 95vw;
+    padding: 16px 4vw;
+  }
+  .pokemon-image-box {
+    width: 120px;
+    height: 120px;
+  }
+  .pokemon-image {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+.tipo-badge {
+  display: inline-block;
+  background: #f5e3a1;
+  color: #7c3aed;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 2px 12px;
+  margin-left: 8px;
+  font-size: 1em;
+  box-shadow: 0 2px 8px #a78bfa22;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.audio-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.audio-icon {
+  width: 32px;
+  height: 32px;
+  background: url('https://cdn-icons-png.flaticon.com/512/616/616554.png') no-repeat center/cover;
+  display: inline-block;
+}
+
+/* Puedes poner esto en src/App.css o donde manejes tus estilos globales */
+
+.search-bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 20px 0;
+  animation: fadeInUp 0.8s;
+  position: relative;
+}
+
+.search-input {
+  padding: 12px 16px;
+  border: 2px solid #2d2d2d;
+  border-radius: 8px 0 0 8px;
+  font-size: 18px;
+  outline: none;
+  transition: border-color 0.2s;
+  background: #fffbe7;
+  color: #222;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.search-input::placeholder {
+  color: #bdbdbd;
+  transition: color 0.2s;
+}
+
+.search-input:focus {
+  border-color: #ffcb05;
+  background: #fffde4;
+}
+
+.search-input:focus::placeholder {
+  color: #ffcb05;
+}
+
+.search-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  background: #3b4cca;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.search-button:hover {
+  background: #2a2fa0;
+  transform: translateY(-2px) scale(1.03);
+}
+
+.search-icon {
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+  background: url('https://cdn-icons-png.flaticon.com/512/622/622669.png') no-repeat center/cover;
+  display: inline-block;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.search-input:focus ~ .search-icon,
+.search-bar-container:hover .search-icon {
+  opacity: 1;
+}
+
+.spinner {
+  border: 3px solid #eee;
+  border-top: 3px solid #3b4cca;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 1s linear infinite;
+  margin-left: 12px;
+}
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.error-message {
+  background: #ffeaea;
+  color: #d90429;
+  border: 1px solid #d90429;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-top: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Autocompletado */
+.autocomplete-list {
+  position: absolute;
+  background: #fffbe7;
+  border: 1px solid #ffcb05;
+  border-radius: 0 0 8px 8px;
+  margin-top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 260px;
+  z-index: 10;
+  box-shadow: 0 2px 8px #a78bfa22;
+  list-style: none;
+  padding: 0;
+  font-size: 16px;
+  max-height: 160px;
+  overflow-y: auto;
+}
+.autocomplete-list li {
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.autocomplete-list li:hover {
+  background: #ffecb3;
+}
+
+/* Historial de búsquedas */
+.historial-busqueda {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.95em;
+}
+.historial-btn {
+  background: #e0e7ff;
+  border: 1px solid #3b4cca;
+  color: #3b4cca;
+  border-radius: 8px;
+  padding: 4px 12px;
+  margin: 2px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1em;
+  transition: background 0.2s, color 0.2s;
+}
+.historial-btn:hover {
+  background: #3b4cca;
+  color: #fff;
+}
+
+/* Responsive para la barra de búsqueda */
+@media (max-width: 600px) {
+  .search-bar-container {
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+  }
+  .autocomplete-list {
+    width: 90vw;
+    left: 5vw;
+    transform: none;
+  }
+}
+
+.sugeridos-container {
+  margin: 18px 0 10px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sugerido-btn {
+  background: #ffcb05;
+  color: #2d2d2d;
+  border: 1px solid #3b4cca;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 1em;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.sugerido-btn:hover {
+  background: #3b4cca;
+  color: #fff;
+}

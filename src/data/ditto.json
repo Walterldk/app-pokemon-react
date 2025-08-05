@@ -1,0 +1,50 @@
+{
+  "nombre": "ídem",
+  "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png",
+  "URL": "https://pokeapi.co/api/v2/pokemon-form/132/",
+  "altura": 3,
+  "peso": 40,
+  "experiencia_base": 101,
+  "habilidades": [
+    {
+      "nombre": "impostor",
+      "url": "https://pokeapi.co/api/v2/ability/150/",
+      "esta_oculto": true,
+      "ranura": 3
+    },
+    {
+      "nombre": "ágil",
+      "url": "https://pokeapi.co/api/v2/ability/7/",
+      "esta_oculto": false,
+      "ranura": 1
+    }
+  ],
+  "movimientos": [
+    {
+      "nombre": "transformar",
+      "url": "https://pokeapi.co/api/v2/move/144/"
+    }
+  ],
+  "tipo": {
+    "nombre": "normal",
+    "url": "https://pokeapi.co/api/v2/type/1/"
+  },
+  "orden": 195,
+  "identificacion": 132,
+  "es_predeterminado": true,
+  "encuentros": "https://pokeapi.co/api/v2/pokemon/132/encuentros",
+  "sonidos": {
+    "ultimo": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/132.ogg",
+    "legado": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/legacy/132.ogg"
+  },
+  "objetos": [
+    {
+      "nombre": "polvo metálico",
+      "url": "https://pokeapi.co/api/v2/item/234/"
+    },
+    {
+      "nombre": "polvo rápido",
+      "url": "https://pokeapi.co/api/v2/item/251/"
+    }
+  ]
+}
